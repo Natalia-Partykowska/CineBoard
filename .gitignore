@@ -1,0 +1,82 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Xcode — user-specific
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Xcode — build artifacts
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode — workspace fluff
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved.lock
+Packages/
+
+# CocoaPods (not used, but be safe)
+Pods/
+
+# Carthage (not used, but be safe)
+Carthage/Build/
+
+# xcodegen generated project (we commit it, but ignore stale caches)
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Node.js (cineboard-backend/)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test/coverage output
+coverage/
+*.lcov
+TestResults*.xcresult
+
+# Credentials / secrets — defensive
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+*.cer
