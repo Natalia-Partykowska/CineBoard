@@ -3,8 +3,7 @@ import SwiftData
 
 @main
 struct CineBoardApp: App {
-    @StateObject private var repository = MoviesRepository(api: MockMoviesAPI())
-    @StateObject private var theme = ThemeManager()
+    @StateObject private var repository = MoviesRepository(api: APIClient())
 
     var body: some Scene {
         WindowGroup {
