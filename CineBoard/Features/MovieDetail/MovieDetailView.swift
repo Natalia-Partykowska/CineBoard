@@ -42,15 +42,12 @@ private struct MovieDetailContent: View {
         .toolbar {
             if case .success(let detail) = viewModel.state {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button {
-                        let movie = makeMovie(from: detail)
-                        watchlistVM.toggle(movie, modelContext: modelContext)
-                    } label: {
-                        let inList = watchlistVM.contains(movieId: detail.id, in: modelContext)
-                        Image(systemName: inList ? "heart.fill" : "heart")
-                            .foregroundStyle(inList ? Color.accentColor : .primary)
-                    }
-                    .accessibilityIdentifier("detail.watchlistToggle")
+                    WatchlistToggleButton(
+                        movieId: detail.id,
+                        makeMovie: { makeMovie(from: detail) },
+                        watchlistVM: watchlistVM,
+                        modelContext: modelContext
+                    )
                 }
             }
         }
@@ -259,7 +256,38 @@ private struct MovieDetailContent: View {
     }
 }
 
-/// Compact "your rating" badge that re-reads SwiftData when the review changes.
+private struct WatchlistToggleButton: View {
+    let movieId: Int
+    let makeMovie: () -> Movie
+    let watchlistVM: WatchlistViewModel
+    let modelContext: ModelContext
+    @Query private var items: [WatchlistItem]
+
+    init(
+        movieId: Int,
+        makeMovie: @escaping () -> Movie,
+        watchlistVM: WatchlistViewModel,
+        modelContext: ModelContext
+    ) {
+        self.movieId = movieId
+        self.makeMovie = makeMovie
+        self.watchlistVM = watchlistVM
+        self.modelContext = modelContext
+        _items = Query(filter: #Predicate<WatchlistItem> { $0.movieId == movieId })
+    }
+
+    var body: some View {
+        let inList = !items.isEmpty
+        Button {
+            watchlistVM.toggle(makeMovie(), modelContext: modelContext)
+        } label: {
+            Image(systemName: inList ? "heart.fill" : "heart")
+                .foregroundStyle(inList ? Color.accentColor : .primary)
+        }
+        .accessibilityIdentifier("detail.watchlistToggle")
+    }
+}
+
 private struct UserReviewSummary: View {
     let movieId: Int
     @Query private var reviews: [UserReview]

@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		04FFA70D7D086068709E2298 /* WatchProvidersDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8977AF952AF889DEAFBD4F55 /* WatchProvidersDTO.swift */; };
 		05E84B3C3E51C3035EDCBCF8 /* LoadingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D049F41E8F8C5DBF9EA4F389 /* LoadingStateView.swift */; };
+		0AA19254BF32892D8D5FDF7F /* AnyCodable.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24E60798E14E245D34B2078 /* AnyCodable.swift */; };
 		0CBB487112F75B90057987FB /* MockMoviesAPITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10BD6B5E795CA97FEC92C369 /* MockMoviesAPITests.swift */; };
 		0DC55F4573F19D4FC1439E1F /* SearchFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD24562B3ABFF8BB40B41803 /* SearchFlowUITests.swift */; };
 		0EDD07EC9060B6244A357768 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = B18A3CD41C556E38A20592F9 /* Kingfisher */; };
@@ -17,16 +19,23 @@
 		13452F249A67C4FCFF6358B8 /* TrailerKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22DDFB474EE77552C25C17E2 /* TrailerKind.swift */; };
 		1394733DC2341A350716C82D /* Trailer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077ECB2CB3A8CD28879B9655 /* Trailer.swift */; };
 		158251E738A741B9099F788C /* GenreMoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A464F32CE5BCD8D678EF35 /* GenreMoviesView.swift */; };
+		18D714B07ECA4EDA6FAE6799 /* WatchProviderDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30762B2752419AC12546B0FE /* WatchProviderDTO.swift */; };
 		1A893A1C0BD6D53BB56ABD0D /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9F3EA7D248D61139430CC3 /* ReviewView.swift */; };
 		1B7F132513B1CDDA0562971A /* MovieCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D728BC7B45B1DF20CBF46DC /* MovieCard.swift */; };
 		1C2086E8ACD872B0EE73189E /* CineBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375FD22BE44A3587649EA6AB /* CineBoardApp.swift */; };
 		1E1F65655D7853D3D25ACD97 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362A5A47D39C886D753C7A15 /* RootView.swift */; };
 		1F7765F3F7A74E240FB11085 /* Genre.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE8FB9C1FF1243FEB5F45F66 /* Genre.swift */; };
 		2238BAAAE2B0EE31F326D3EE /* SearchViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90252A7C5C2BED22CEA5DF31 /* SearchViewModelTests.swift */; };
+		29D383BB9BF57726BD89AE7E /* MovieMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 402C84C254DB7A639CE1596C /* MovieMapper.swift */; };
 		2A532A06FA92296C42A67FDC /* GenreMoviesViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D391519B296E3812E0929511 /* GenreMoviesViewModelTests.swift */; };
 		2A5833A772E190E17A2125C3 /* MockFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00398AE269B8FA247A419CA3 /* MockFixtures.swift */; };
+		2C39956D2E155923CE50B9AF /* APIErrorMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE62BFE5C9D2977D0EA5E0E4 /* APIErrorMapper.swift */; };
+		2F46EBE56BA486F865A6C740 /* TrailerMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B67ED590F1987BC97DDF1A25 /* TrailerMapper.swift */; };
+		341EC75B685D000F640ADEB9 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D75F4262F8CFA469D9743028 /* APIClient.swift */; };
+		36CEEDB6F9395BEB17EA3F5E /* GenreMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6695CB5CAD80142501F096DE /* GenreMapper.swift */; };
 		3BA756F8F662C3EF75E0CB11 /* CastMember.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEDC7FD0F9ADB7AD08D40FCB /* CastMember.swift */; };
 		41DF8BEF3EBA7070D8142F3A /* MoviePosterRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 765E1078CEDE6C21B0F94D5C /* MoviePosterRow.swift */; };
+		480CAF9FB50287884434C359 /* PaginatedResponseDTO+Domain.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAEFF1A15E00C31CE665506E /* PaginatedResponseDTO+Domain.swift */; };
 		4866D16BEDEB310F84F90D85 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EEE5A9DF940CF1EBE308BD4 /* Movie.swift */; };
 		496577381FDF5E5C3386C279 /* MoviesAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FD0607AF08333094EED3DA /* MoviesAPI.swift */; };
 		499E6C6C38EAE36D4B70610F /* Localized.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2E844A23E1D27E0FB3B9A4E /* Localized.swift */; };
@@ -40,18 +49,27 @@
 		79F7B3CC60128EFCE700DD62 /* GenresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FAD41D1DC7659013CFEB14 /* GenresView.swift */; };
 		7AE4F0BDB7E7DB325424A349 /* TrailerPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 387E9766A9CB78AB29484C1A /* TrailerPlayerView.swift */; };
 		7CC484E860972F23D40EA0F5 /* ComponentSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5CC61B13AB258ADDAA5282 /* ComponentSnapshotTests.swift */; };
+		7D5011B04E7C5C6A6F4D6FA7 /* APIErrorDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D9647906AF57E10E767AE7 /* APIErrorDTO.swift */; };
 		86412E288DC99EEA43A535D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FBBB9454FEBA79D0088C38DC /* Assets.xcassets */; };
 		86BCE83114706113B40B8ACA /* RatingStarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DABE2A7969C92F929101348 /* RatingStarsView.swift */; };
+		8A463E2DC2FEC8596967DF90 /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD9343CFEBCBDC8D790308D9 /* APIConfiguration.swift */; };
 		8B506FD2BAC6E3A055184D26 /* YouTubePlayerKit in Frameworks */ = {isa = PBXBuildFile; productRef = FF0FB17E03E7D7765FFA0BC4 /* YouTubePlayerKit */; };
+		8C38CFE0F84615B9D687F22D /* PaginatedResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5B8B1CE083C3F90B94BDF5 /* PaginatedResponseDTO.swift */; };
 		8DDB4C84E41D9EEB7A03DA0B /* ReviewStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACDC62A10B5245A3D600E58 /* ReviewStoreTests.swift */; };
+		8F35088A8BC9B58268058BD5 /* MovieSummaryDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8035117A80B5959789C1CFB7 /* MovieSummaryDTO.swift */; };
 		92A10D35E23267645328D8B0 /* MovieDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7489E0D8BA48EEEFFCD7A2EE /* MovieDetail.swift */; };
 		9552C183DEA038EBB4DEE9F5 /* GenresViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376E823A2E7CAF92071CDE6B /* GenresViewModelTests.swift */; };
 		95A24076B160A1234FF23CAC /* HomeViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C416265E831F417C0DFBF08A /* HomeViewModelTests.swift */; };
 		98F851D5B87256AED9116F5F /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F635D0369F6F2F56755128 /* SearchViewModel.swift */; };
+		99CEB53ED7B2C4D147E0179E /* VideoDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED84F0DBB67FC16E396A4C2 /* VideoDTO.swift */; };
 		A0A9461DC9A1EA854AAD9176 /* CineBoardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BBF73AB3FAE56E132B667D /* CineBoardTests.swift */; };
 		A24197DC0F0FED8D91A00D32 /* RemoteImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B2210415299818867B6D6D /* RemoteImage.swift */; };
+		A241CE05CC810773492A965D /* DateRangeDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F2985D05B2D424D3509081 /* DateRangeDTO.swift */; };
 		A35F0F07D04AC7B55D25BB1D /* UserReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F053C909ECB8A307B57724B0 /* UserReview.swift */; };
+		A3C131549ED9E455AB6B6BEB /* MovieDetailMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8138AD5F3769F91113130BE1 /* MovieDetailMapper.swift */; };
 		A3D57F28DB160B2D54C0A40B /* MoviesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9C292070B41345E162DB353 /* MoviesRepository.swift */; };
+		A521D24B767E91001B1197F4 /* GenresListDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410C947BDC5F3E940AA18401 /* GenresListDTO.swift */; };
+		AA953221CE43455449F7F401 /* CastMemberDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181A4AB48481AC1C4D7492EC /* CastMemberDTO.swift */; };
 		ACF224730E5334C53090C38C /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 978EC7F78C14FFF80270E550 /* SearchView.swift */; };
 		AEA2DB3FC94CE7E6FBB033B8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F21E88195509103AD91BBD0B /* HomeView.swift */; };
 		B4B6B4D903F2B211F7A6D6BE /* WatchlistFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14AE2611E7AB620A6385E781 /* WatchlistFlowUITests.swift */; };
@@ -60,6 +78,8 @@
 		BBDFDCFA538BC09216EC9F41 /* GenresViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E6CE29B81FB8F6049E16DF /* GenresViewModel.swift */; };
 		BCA9E7367BB4C55536215747 /* CineBoardUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696A5147C31ADFF9A397F435 /* CineBoardUITests.swift */; };
 		BFA1D0D6E47151BA987FF60A /* WatchProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66AD598656A41717ED3AE33E /* WatchProvider.swift */; };
+		C073388A205B07E9B4FC5B90 /* WatchAvailabilityMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF951210EEAA4246FCFB752B /* WatchAvailabilityMapper.swift */; };
+		C075D3EADBD6AA76FCFC53B6 /* MovieDetailDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA82E92537A60B71E2AF20F /* MovieDetailDTO.swift */; };
 		CBB4E4E6E6830392642C18D5 /* MovieDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9DDB3D1A17A8F876CADBED5 /* MovieDetailViewModelTests.swift */; };
 		CD56BCB51417B70FAA7081A3 /* MockMoviesAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4484C5BF525FFB29D3692EF2 /* MockMoviesAPI.swift */; };
 		CEAE7B615A81D6B3E3FB23BF /* MovieDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C94E5ABE0F1F5C06D36662C /* MovieDetailViewModel.swift */; };
@@ -70,9 +90,11 @@
 		D5322231D6ACBF83E67EA74A /* WatchlistStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B659DFACD98C399D2A6031CE /* WatchlistStoreTests.swift */; };
 		D8FFC3D0E11A8C07DE8CE529 /* WatchlistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F31C8EE616E2A33176376685 /* WatchlistItem.swift */; };
 		DC2C1A7EF64757FD8A226203 /* WatchAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC6C383BEE3324B2540BA784 /* WatchAvailability.swift */; };
+		DE823C26E830FD17DEF7BC9C /* GenreDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23AE0C4C862369A5FC6EEFA9 /* GenreDTO.swift */; };
 		E121A9C752A2E232EA9C14DE /* MovieRowItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC8F37F2C75505305FC1DCE8 /* MovieRowItem.swift */; };
 		E25EB83DBA8ECB8FFE76DC13 /* MovieDetailSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 113AEC610E6BE1FEC86E6874 /* MovieDetailSnapshotTests.swift */; };
 		E8023732383DFEC7229D7C8D /* ReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53DE5EE46EC2DFFABA7484DE /* ReviewViewModel.swift */; };
+		ECC1A8515E9428E722515777 /* DTOMapperSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D333ADD06E44980195B66B3 /* DTOMapperSupport.swift */; };
 		F22D00347C0195469D81C50A /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E995EC3677C909885BE8413 /* EmptyStateView.swift */; };
 		F25005457527EE743C2AA5FE /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ADBE556C79191EBB8B2395 /* AppError.swift */; };
 		F2C1D087BF72F9D4B07B42A1 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31F368C878510607964EA8CB /* ThemeManager.swift */; };
@@ -113,14 +135,17 @@
 		113AEC610E6BE1FEC86E6874 /* MovieDetailSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailSnapshotTests.swift; sourceTree = "<group>"; };
 		14AE2611E7AB620A6385E781 /* WatchlistFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistFlowUITests.swift; sourceTree = "<group>"; };
 		1668D8E9442BA18CFF20F7F0 /* HomeFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeFlowUITests.swift; sourceTree = "<group>"; };
+		181A4AB48481AC1C4D7492EC /* CastMemberDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastMemberDTO.swift; sourceTree = "<group>"; };
 		1C94E5ABE0F1F5C06D36662C /* MovieDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewModel.swift; sourceTree = "<group>"; };
 		1D728BC7B45B1DF20CBF46DC /* MovieCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCard.swift; sourceTree = "<group>"; };
 		1F61FFEA4E2789BDB9B49C17 /* LoadingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingState.swift; sourceTree = "<group>"; };
 		223AAD7BA39B3CB5905A6732 /* StreamingProviderChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingProviderChipView.swift; sourceTree = "<group>"; };
 		22DDFB474EE77552C25C17E2 /* TrailerKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerKind.swift; sourceTree = "<group>"; };
+		23AE0C4C862369A5FC6EEFA9 /* GenreDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreDTO.swift; sourceTree = "<group>"; };
 		27DAFB9D07305764B3EC5E4F /* MovieRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieRoute.swift; sourceTree = "<group>"; };
 		2F1F700FC7B9DF991227ED99 /* CineBoardSnapshotTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CineBoardSnapshotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		30106A032078D8B2DEBDC4B9 /* CineBoardUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CineBoardUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		30762B2752419AC12546B0FE /* WatchProviderDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchProviderDTO.swift; sourceTree = "<group>"; };
 		30880A75FA9E48CFEDE765F0 /* GenreMoviesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreMoviesViewModel.swift; sourceTree = "<group>"; };
 		31F368C878510607964EA8CB /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
 		34FD0607AF08333094EED3DA /* MoviesAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesAPI.swift; sourceTree = "<group>"; };
@@ -128,43 +153,61 @@
 		375FD22BE44A3587649EA6AB /* CineBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CineBoardApp.swift; sourceTree = "<group>"; };
 		376E823A2E7CAF92071CDE6B /* GenresViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenresViewModelTests.swift; sourceTree = "<group>"; };
 		387E9766A9CB78AB29484C1A /* TrailerPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerPlayerView.swift; sourceTree = "<group>"; };
+		3D333ADD06E44980195B66B3 /* DTOMapperSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DTOMapperSupport.swift; sourceTree = "<group>"; };
 		3DABE2A7969C92F929101348 /* RatingStarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingStarsView.swift; sourceTree = "<group>"; };
 		3FE2EF36F2EE2E03631028BA /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		402C84C254DB7A639CE1596C /* MovieMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieMapper.swift; sourceTree = "<group>"; };
+		410C947BDC5F3E940AA18401 /* GenresListDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenresListDTO.swift; sourceTree = "<group>"; };
 		4484C5BF525FFB29D3692EF2 /* MockMoviesAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMoviesAPI.swift; sourceTree = "<group>"; };
+		49F2985D05B2D424D3509081 /* DateRangeDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateRangeDTO.swift; sourceTree = "<group>"; };
 		4F55CFE4DF73340706DA6F76 /* CountingMockAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountingMockAPI.swift; sourceTree = "<group>"; };
 		51E6CE29B81FB8F6049E16DF /* GenresViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenresViewModel.swift; sourceTree = "<group>"; };
 		53DE5EE46EC2DFFABA7484DE /* ReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewViewModel.swift; sourceTree = "<group>"; };
 		5AB82AE9AE2CC5B6DC2523E1 /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
 		5EEE5A9DF940CF1EBE308BD4 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		61D9647906AF57E10E767AE7 /* APIErrorDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIErrorDTO.swift; sourceTree = "<group>"; };
+		6695CB5CAD80142501F096DE /* GenreMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreMapper.swift; sourceTree = "<group>"; };
 		66AD598656A41717ED3AE33E /* WatchProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchProvider.swift; sourceTree = "<group>"; };
 		696A5147C31ADFF9A397F435 /* CineBoardUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CineBoardUITests.swift; sourceTree = "<group>"; };
 		6A372B60D0C04E0B3B49C0C7 /* CineBoard.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CineBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D5B8B1CE083C3F90B94BDF5 /* PaginatedResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaginatedResponseDTO.swift; sourceTree = "<group>"; };
 		7489E0D8BA48EEEFFCD7A2EE /* MovieDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetail.swift; sourceTree = "<group>"; };
 		765E1078CEDE6C21B0F94D5C /* MoviePosterRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviePosterRow.swift; sourceTree = "<group>"; };
 		7ACDC62A10B5245A3D600E58 /* ReviewStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewStoreTests.swift; sourceTree = "<group>"; };
 		7E995EC3677C909885BE8413 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
 		7F04D6C2127704184F040607 /* CineBoardTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CineBoardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8035117A80B5959789C1CFB7 /* MovieSummaryDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieSummaryDTO.swift; sourceTree = "<group>"; };
+		8138AD5F3769F91113130BE1 /* MovieDetailMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailMapper.swift; sourceTree = "<group>"; };
 		88B35C362D9A6804075B0DDE /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		8977AF952AF889DEAFBD4F55 /* WatchProvidersDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchProvidersDTO.swift; sourceTree = "<group>"; };
 		90252A7C5C2BED22CEA5DF31 /* SearchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModelTests.swift; sourceTree = "<group>"; };
 		95290AE9725977EB0C9AD798 /* Debouncer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Debouncer.swift; sourceTree = "<group>"; };
 		978EC7F78C14FFF80270E550 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		97ADBE556C79191EBB8B2395 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
 		9CE0E4E01A6DBA718015C495 /* PaginatedPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaginatedPage.swift; sourceTree = "<group>"; };
+		ABA82E92537A60B71E2AF20F /* MovieDetailDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailDTO.swift; sourceTree = "<group>"; };
 		AD24562B3ABFF8BB40B41803 /* SearchFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchFlowUITests.swift; sourceTree = "<group>"; };
 		AD5CC61B13AB258ADDAA5282 /* ComponentSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComponentSnapshotTests.swift; sourceTree = "<group>"; };
 		AE9F3EA7D248D61139430CC3 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		AED84F0DBB67FC16E396A4C2 /* VideoDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoDTO.swift; sourceTree = "<group>"; };
 		B2E844A23E1D27E0FB3B9A4E /* Localized.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localized.swift; sourceTree = "<group>"; };
 		B4A36027921893A6FCB41241 /* GenreChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreChipView.swift; sourceTree = "<group>"; };
 		B659DFACD98C399D2A6031CE /* WatchlistStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistStoreTests.swift; sourceTree = "<group>"; };
+		B67ED590F1987BC97DDF1A25 /* TrailerMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerMapper.swift; sourceTree = "<group>"; };
 		C2615142684128EB0A82E05D /* MovieDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailView.swift; sourceTree = "<group>"; };
 		C416265E831F417C0DFBF08A /* HomeViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModelTests.swift; sourceTree = "<group>"; };
 		C7B2210415299818867B6D6D /* RemoteImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteImage.swift; sourceTree = "<group>"; };
 		C9DDB3D1A17A8F876CADBED5 /* MovieDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewModelTests.swift; sourceTree = "<group>"; };
+		CE62BFE5C9D2977D0EA5E0E4 /* APIErrorMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIErrorMapper.swift; sourceTree = "<group>"; };
 		CE8FB9C1FF1243FEB5F45F66 /* Genre.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Genre.swift; sourceTree = "<group>"; };
 		D049F41E8F8C5DBF9EA4F389 /* LoadingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingStateView.swift; sourceTree = "<group>"; };
+		D24E60798E14E245D34B2078 /* AnyCodable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnyCodable.swift; sourceTree = "<group>"; };
 		D391519B296E3812E0929511 /* GenreMoviesViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreMoviesViewModelTests.swift; sourceTree = "<group>"; };
+		D75F4262F8CFA469D9743028 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 		DD382658B0B034F44E90ADEB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DD9343CFEBCBDC8D790308D9 /* APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfiguration.swift; sourceTree = "<group>"; };
 		DDA4AA58FB7D7A42B6307E5C /* MoviesRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesRepositoryTests.swift; sourceTree = "<group>"; };
+		DF951210EEAA4246FCFB752B /* WatchAvailabilityMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAvailabilityMapper.swift; sourceTree = "<group>"; };
 		E51660CDAB2CFD07626CB663 /* WatchlistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistViewModel.swift; sourceTree = "<group>"; };
 		E9C292070B41345E162DB353 /* MoviesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesRepository.swift; sourceTree = "<group>"; };
 		EC6C383BEE3324B2540BA784 /* WatchAvailability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAvailability.swift; sourceTree = "<group>"; };
@@ -177,6 +220,7 @@
 		F46D03DB3163CDDCE710A3B8 /* CastMemberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastMemberView.swift; sourceTree = "<group>"; };
 		F4BBF73AB3FAE56E132B667D /* CineBoardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CineBoardTests.swift; sourceTree = "<group>"; };
 		F9A464F32CE5BCD8D678EF35 /* GenreMoviesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreMoviesView.swift; sourceTree = "<group>"; };
+		FAEFF1A15E00C31CE665506E /* PaginatedResponseDTO+Domain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PaginatedResponseDTO+Domain.swift"; sourceTree = "<group>"; };
 		FBBB9454FEBA79D0088C38DC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FEDC7FD0F9ADB7AD08D40FCB /* CastMember.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastMember.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -221,6 +265,25 @@
 				387E9766A9CB78AB29484C1A /* TrailerPlayerView.swift */,
 			);
 			path = MovieDetail;
+			sourceTree = "<group>";
+		};
+		133BA1DBC4AA8339BAFC1CEF /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				D24E60798E14E245D34B2078 /* AnyCodable.swift */,
+				61D9647906AF57E10E767AE7 /* APIErrorDTO.swift */,
+				181A4AB48481AC1C4D7492EC /* CastMemberDTO.swift */,
+				49F2985D05B2D424D3509081 /* DateRangeDTO.swift */,
+				23AE0C4C862369A5FC6EEFA9 /* GenreDTO.swift */,
+				410C947BDC5F3E940AA18401 /* GenresListDTO.swift */,
+				ABA82E92537A60B71E2AF20F /* MovieDetailDTO.swift */,
+				8035117A80B5959789C1CFB7 /* MovieSummaryDTO.swift */,
+				6D5B8B1CE083C3F90B94BDF5 /* PaginatedResponseDTO.swift */,
+				AED84F0DBB67FC16E396A4C2 /* VideoDTO.swift */,
+				30762B2752419AC12546B0FE /* WatchProviderDTO.swift */,
+				8977AF952AF889DEAFBD4F55 /* WatchProvidersDTO.swift */,
+			);
+			path = DTO;
 			sourceTree = "<group>";
 		};
 		36E1AE204538C762E57D2026 /* CineBoardSnapshotTests */ = {
@@ -376,12 +439,31 @@
 		A5E675263456162ABDE3A89F /* Networking */ = {
 			isa = PBXGroup;
 			children = (
+				133BA1DBC4AA8339BAFC1CEF /* DTO */,
+				C5BE0A8F19232DE9843CE1C8 /* Mappers */,
+				D75F4262F8CFA469D9743028 /* APIClient.swift */,
+				DD9343CFEBCBDC8D790308D9 /* APIConfiguration.swift */,
 				00398AE269B8FA247A419CA3 /* MockFixtures.swift */,
 				4484C5BF525FFB29D3692EF2 /* MockMoviesAPI.swift */,
 				34FD0607AF08333094EED3DA /* MoviesAPI.swift */,
 				E9C292070B41345E162DB353 /* MoviesRepository.swift */,
 			);
 			path = Networking;
+			sourceTree = "<group>";
+		};
+		C5BE0A8F19232DE9843CE1C8 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				CE62BFE5C9D2977D0EA5E0E4 /* APIErrorMapper.swift */,
+				3D333ADD06E44980195B66B3 /* DTOMapperSupport.swift */,
+				6695CB5CAD80142501F096DE /* GenreMapper.swift */,
+				8138AD5F3769F91113130BE1 /* MovieDetailMapper.swift */,
+				402C84C254DB7A639CE1596C /* MovieMapper.swift */,
+				FAEFF1A15E00C31CE665506E /* PaginatedResponseDTO+Domain.swift */,
+				B67ED590F1987BC97DDF1A25 /* TrailerMapper.swift */,
+				DF951210EEAA4246FCFB752B /* WatchAvailabilityMapper.swift */,
+			);
+			path = Mappers;
 			sourceTree = "<group>";
 		};
 		E2F38FD8A1F539FC52C0EE7D = {
@@ -624,17 +706,28 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				341EC75B685D000F640ADEB9 /* APIClient.swift in Sources */,
+				8A463E2DC2FEC8596967DF90 /* APIConfiguration.swift in Sources */,
+				7D5011B04E7C5C6A6F4D6FA7 /* APIErrorDTO.swift in Sources */,
+				2C39956D2E155923CE50B9AF /* APIErrorMapper.swift in Sources */,
+				0AA19254BF32892D8D5FDF7F /* AnyCodable.swift in Sources */,
 				F25005457527EE743C2AA5FE /* AppError.swift in Sources */,
 				3BA756F8F662C3EF75E0CB11 /* CastMember.swift in Sources */,
+				AA953221CE43455449F7F401 /* CastMemberDTO.swift in Sources */,
 				F30A77B7810ECF92AFD5F54A /* CastMemberView.swift in Sources */,
 				1C2086E8ACD872B0EE73189E /* CineBoardApp.swift in Sources */,
+				ECC1A8515E9428E722515777 /* DTOMapperSupport.swift in Sources */,
+				A241CE05CC810773492A965D /* DateRangeDTO.swift in Sources */,
 				6A04B65052974E9B096FA94F /* Debouncer.swift in Sources */,
 				F22D00347C0195469D81C50A /* EmptyStateView.swift in Sources */,
 				B72E88203C564EA88DD1C959 /* ErrorStateView.swift in Sources */,
 				1F7765F3F7A74E240FB11085 /* Genre.swift in Sources */,
 				B6DE8963226212C487AF9502 /* GenreChipView.swift in Sources */,
+				DE823C26E830FD17DEF7BC9C /* GenreDTO.swift in Sources */,
+				36CEEDB6F9395BEB17EA3F5E /* GenreMapper.swift in Sources */,
 				158251E738A741B9099F788C /* GenreMoviesView.swift in Sources */,
 				12E7D4A5D7768550CBDC88A1 /* GenreMoviesViewModel.swift in Sources */,
+				A521D24B767E91001B1197F4 /* GenresListDTO.swift in Sources */,
 				79F7B3CC60128EFCE700DD62 /* GenresView.swift in Sources */,
 				BBDFDCFA538BC09216EC9F41 /* GenresViewModel.swift in Sources */,
 				AEA2DB3FC94CE7E6FBB033B8 /* HomeView.swift in Sources */,
@@ -647,15 +740,21 @@
 				4866D16BEDEB310F84F90D85 /* Movie.swift in Sources */,
 				1B7F132513B1CDDA0562971A /* MovieCard.swift in Sources */,
 				92A10D35E23267645328D8B0 /* MovieDetail.swift in Sources */,
+				C075D3EADBD6AA76FCFC53B6 /* MovieDetailDTO.swift in Sources */,
+				A3C131549ED9E455AB6B6BEB /* MovieDetailMapper.swift in Sources */,
 				7033A49B6F9DB9EB1A34F2E6 /* MovieDetailView.swift in Sources */,
 				CEAE7B615A81D6B3E3FB23BF /* MovieDetailViewModel.swift in Sources */,
+				29D383BB9BF57726BD89AE7E /* MovieMapper.swift in Sources */,
 				41DF8BEF3EBA7070D8142F3A /* MoviePosterRow.swift in Sources */,
 				12853E582504BCE372B989BF /* MovieRoute.swift in Sources */,
 				E121A9C752A2E232EA9C14DE /* MovieRowItem.swift in Sources */,
 				6C0248695FCFBDDA0D728C43 /* MovieStatus.swift in Sources */,
+				8F35088A8BC9B58268058BD5 /* MovieSummaryDTO.swift in Sources */,
 				496577381FDF5E5C3386C279 /* MoviesAPI.swift in Sources */,
 				A3D57F28DB160B2D54C0A40B /* MoviesRepository.swift in Sources */,
 				78D4C57B195F183662A59397 /* PaginatedPage.swift in Sources */,
+				480CAF9FB50287884434C359 /* PaginatedResponseDTO+Domain.swift in Sources */,
+				8C38CFE0F84615B9D687F22D /* PaginatedResponseDTO.swift in Sources */,
 				86BCE83114706113B40B8ACA /* RatingStarsView.swift in Sources */,
 				A24197DC0F0FED8D91A00D32 /* RemoteImage.swift in Sources */,
 				1A893A1C0BD6D53BB56ABD0D /* ReviewView.swift in Sources */,
@@ -668,10 +767,15 @@
 				F2C1D087BF72F9D4B07B42A1 /* ThemeManager.swift in Sources */,
 				1394733DC2341A350716C82D /* Trailer.swift in Sources */,
 				13452F249A67C4FCFF6358B8 /* TrailerKind.swift in Sources */,
+				2F46EBE56BA486F865A6C740 /* TrailerMapper.swift in Sources */,
 				7AE4F0BDB7E7DB325424A349 /* TrailerPlayerView.swift in Sources */,
 				A35F0F07D04AC7B55D25BB1D /* UserReview.swift in Sources */,
+				99CEB53ED7B2C4D147E0179E /* VideoDTO.swift in Sources */,
 				DC2C1A7EF64757FD8A226203 /* WatchAvailability.swift in Sources */,
+				C073388A205B07E9B4FC5B90 /* WatchAvailabilityMapper.swift in Sources */,
 				BFA1D0D6E47151BA987FF60A /* WatchProvider.swift in Sources */,
+				18D714B07ECA4EDA6FAE6799 /* WatchProviderDTO.swift in Sources */,
+				04FFA70D7D086068709E2298 /* WatchProvidersDTO.swift in Sources */,
 				D8FFC3D0E11A8C07DE8CE529 /* WatchlistItem.swift in Sources */,
 				F6139668875B99DBAC396068 /* WatchlistView.swift in Sources */,
 				F71C1433E5D5C90C1CCAAB4F /* WatchlistViewModel.swift in Sources */,

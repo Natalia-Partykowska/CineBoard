@@ -4,6 +4,7 @@ import SwiftData
 @main
 struct CineBoardApp: App {
     @StateObject private var repository = MoviesRepository(api: APIClient())
+    @StateObject private var theme = ThemeManager()
 
     var body: some Scene {
         WindowGroup {
