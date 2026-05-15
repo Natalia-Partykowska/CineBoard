@@ -8,6 +8,7 @@ options:
   groupSortPosition: top
   generateEmptyDirectories: true
   defaultConfig: Debug
+  xcodeVersion: "15.4"
 
 configs:
   Debug: debug
@@ -27,6 +28,17 @@ settings:
     CURRENT_PROJECT_VERSION: "1"
     MARKETING_VERSION: "1.0.0"
 
+packages:
+  Kingfisher:
+    url: https://github.com/onevcat/Kingfisher
+    from: 7.11.0
+  YouTubePlayerKit:
+    url: https://github.com/SvenTiigi/YouTubePlayerKit
+    from: 1.7.0
+  SnapshotTesting:
+    url: https://github.com/pointfreeco/swift-snapshot-testing
+    from: 1.17.0
+
 targets:
   CineBoard:
     type: application
@@ -36,6 +48,10 @@ targets:
       - path: CineBoard
         excludes:
           - "**/.DS_Store"
+    dependencies:
+      - package: Kingfisher
+      - package: YouTubePlayerKit
+        product: YouTubePlayerKit
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.cineboard.app
@@ -47,6 +63,8 @@ targets:
         TARGETED_DEVICE_FAMILY: "1"
         SUPPORTS_MACCATALYST: NO
         SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
 
   CineBoardTests:
     type: bundle.unit-test
@@ -61,6 +79,25 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.cineboard.app.tests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/CineBoard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CineBoard"
+
+  CineBoardSnapshotTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: CineBoardSnapshotTests
+        excludes:
+          - "**/.DS_Store"
+          - "__Snapshots__/**"
+    dependencies:
+      - target: CineBoard
+      - package: SnapshotTesting
+        product: SnapshotTesting
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cineboard.app.snapshottests
         BUNDLE_LOADER: "$(TEST_HOST)"
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/CineBoard.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CineBoard"
 
@@ -85,6 +122,7 @@ schemes:
       targets:
         CineBoard: all
         CineBoardTests: [test]
+        CineBoardSnapshotTests: [test]
         CineBoardUITests: [test]
     run:
       config: Debug
@@ -92,6 +130,7 @@ schemes:
       config: Debug
       targets:
         - CineBoardTests
+        - CineBoardSnapshotTests
         - CineBoardUITests
     profile:
       config: Release

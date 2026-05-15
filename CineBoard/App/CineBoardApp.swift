@@ -7,8 +7,10 @@ struct CineBoardApp: App {
 
     var body: some Scene {
         WindowGroup {
-            Text("CineBoard")
+            RootView()
                 .environmentObject(repository)
+                .environmentObject(theme)
+                .preferredColorScheme(theme.theme.colorScheme)
         }
         .modelContainer(for: [WatchlistItem.self, UserReview.self])
     }
