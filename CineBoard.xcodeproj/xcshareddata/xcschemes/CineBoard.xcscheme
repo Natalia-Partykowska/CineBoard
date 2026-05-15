@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1430"
+   LastUpgradeVersion = "1540"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -18,6 +18,20 @@
                BlueprintIdentifier = "A452701FF6187E06112ACD7F"
                BuildableName = "CineBoard.app"
                BlueprintName = "CineBoard"
+               ReferencedContainer = "container:CineBoard.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "F66421A68FEF00F4E7E93D68"
+               BuildableName = "CineBoardSnapshotTests.xctest"
+               BlueprintName = "CineBoardSnapshotTests"
                ReferencedContainer = "container:CineBoard.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -75,6 +89,17 @@
                BlueprintIdentifier = "6C555AA1E033FBBD2D313ECA"
                BuildableName = "CineBoardTests.xctest"
                BlueprintName = "CineBoardTests"
+               ReferencedContainer = "container:CineBoard.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "F66421A68FEF00F4E7E93D68"
+               BuildableName = "CineBoardSnapshotTests.xctest"
+               BlueprintName = "CineBoardSnapshotTests"
                ReferencedContainer = "container:CineBoard.xcodeproj">
             </BuildableReference>
          </TestableReference>
