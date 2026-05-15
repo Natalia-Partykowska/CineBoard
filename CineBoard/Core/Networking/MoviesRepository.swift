@@ -4,7 +4,7 @@ import Combine
 /// In-memory cache for genres + per-id movie details.
 @MainActor
 final class MoviesRepository: ObservableObject {
-    private let api: MoviesAPI
+    let api: MoviesAPI
 
     @Published private(set) var genres: [Genre] = []
     private var detailCache: [Int: MovieDetail] = [:]
