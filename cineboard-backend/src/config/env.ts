@@ -33,4 +33,7 @@ export function validateEnv(): void {
 
 export const env = {
   port: Number.parseInt(process.env.PORT ?? "3000", 10),
+  tmdbApiKey: process.env.TMDB_API_KEY ?? "",
+  youtubeApiKey: process.env.YOUTUBE_API_KEY ?? "",
+  watchmodeApiKey: process.env.WATCHMODE_API_KEY ?? "",
 };

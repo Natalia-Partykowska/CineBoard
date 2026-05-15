@@ -19,6 +19,9 @@ export function errorHandler(
   res: Response,
   _next: NextFunction
 ): void {
+  res.setHeader("X-Cache", "MISS");
+  res.setHeader("Cache-Control", "no-store");
+
   if (error instanceof HttpError) {
     res.status(error.status).json({
       error: {
